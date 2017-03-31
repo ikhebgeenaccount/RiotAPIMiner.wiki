@@ -6,7 +6,9 @@
 A Requester sends requests to a Riot API endpoint and returns a JSONObject with the response.
 
 ## Constructing
+_Constructor_    
 `Requester(RiotAPI api)`  
+_Arguments_  
 `api` - The RiotAPI to send the requests through
 
 ## Sending requests
