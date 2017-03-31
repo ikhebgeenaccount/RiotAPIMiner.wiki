@@ -1,1 +1,13 @@
-[Coming]
+# Requester
+[Current source version]()  
+[Experimental source version](https://github.com/ikhebgeenaccount/RiotAPIMiner/blob/dev/src/api/Requester.java)
+***
+
+A Requester sends requests to a Riot API endpoint and returns a JSONObject with the response.
+
+## Constructing
+`Requester(RiotAPI api)`
+`api` - The RiotAPI to send the requests through
+
+## Sending requests
+A request can be send by calling `request(String endpoint, HashMap<String, Object> arguments)`, where `endpoint` is an [endpoint identifier]() and `arguments` a `HashMap` containing the arguments for the endpoint.
