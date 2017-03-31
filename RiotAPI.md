@@ -6,7 +6,9 @@
 RiotAPI builds the URLs that are used to request data from the Riot API.
 
 ## Constructing RiotAPI
+_Constructor_  
 `RiotAPI(String key, String region)`  
+_Arguments_  
 `key` - The API key  
 `region` - The region (EUW, NA, etc)
 
