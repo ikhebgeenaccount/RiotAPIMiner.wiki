@@ -1,6 +1,6 @@
 # Sequencer
 [Current source version]()  
-[Experimental source version](https://github.com/ikhebgeenaccount/RiotAPIMiner/blob/dev/src/api/Sequencer.java)
+[Experimental source version](https://github.com/ikhebgeenaccount/RiotAPIMiner/blob/dev/src/com/ihga/api/Sequencer.java)
 ***
 
 A Sequencer can be used to repeatedly request the same thing from a Requester, but every next request the arguments get incremented. This is particularly useful if you want to obtain a lot of something: matches have matchIds, which are sequential. This means that if you have a matchId from some point in time, you can obtain every other match after that by incrementing that matchId every time you request a match.
