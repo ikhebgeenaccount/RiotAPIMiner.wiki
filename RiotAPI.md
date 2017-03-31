@@ -1,6 +1,6 @@
 # RiotAPI
 [Current source version]()  
-[Experimental source version](https://github.com/ikhebgeenaccount/RiotAPIMiner/blob/dev/src/api/RiotAPI.java)
+[Experimental source version](https://github.com/ikhebgeenaccount/RiotAPIMiner/blob/dev/src/com/ihga/api/RiotAPI.java)
 ***
 
 RiotAPI builds the URLs that are used to request data from the Riot API.
