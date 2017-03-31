@@ -6,10 +6,10 @@ This wiki contains (or will contain) documentation on the library, what it conta
 
 
 ## Documentation
-[Supported endpoints]()  
-[Included formatters]()  
-[Included filters]()  
-[Fetcher]()  
-[Sequencer]()  
-[Requester]()  
-[RiotAPI]()  
+[Supported endpoints](https://github.com/ikhebgeenaccount/RiotAPIMiner/wiki/Supported-endpoints)  
+[Included formatters](https://github.com/ikhebgeenaccount/RiotAPIMiner/wiki/Included-formatters)  
+[Included filters](https://github.com/ikhebgeenaccount/RiotAPIMiner/wiki/Included-filters)  
+[Fetcher](https://github.com/ikhebgeenaccount/RiotAPIMiner/wiki/Fetcher)  
+[Sequencer](https://github.com/ikhebgeenaccount/RiotAPIMiner/wiki/Sequencer)  
+[Requester](https://github.com/ikhebgeenaccount/RiotAPIMiner/wiki/Requester)  
+[RiotAPI](https://github.com/ikhebgeenaccount/RiotAPIMiner/wiki/RiotAPI)  
