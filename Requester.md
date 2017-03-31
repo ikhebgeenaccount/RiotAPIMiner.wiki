@@ -1,6 +1,6 @@
 # Requester
 [Current source version]()  
-[Experimental source version](https://github.com/ikhebgeenaccount/RiotAPIMiner/blob/dev/src/api/Requester.java)
+[Experimental source version](https://github.com/ikhebgeenaccount/RiotAPIMiner/blob/dev/src/com/ihga/api/Requester.java)
 ***
 
 A Requester sends requests to a Riot API endpoint and returns a JSONObject with the response.
